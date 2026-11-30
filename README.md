@@ -41,3 +41,7 @@ git clone https://github.com/studio-js/ainews-run.git .claude/skills/ainews-run
 
 - [ainews-knowledge](https://github.com/studio-js/ainews-knowledge): 과거 호 조회와 별칭 사전 관리
 - [ainews-ops](https://github.com/studio-js/ainews-ops): 파이프라인의 진행 상태, 비용, 가드 훅, 설치 점검
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다.
